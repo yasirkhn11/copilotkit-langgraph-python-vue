@@ -368,7 +368,7 @@ jobs:
           set -euo pipefail
           mkdir -p logs
           nohup bash start-all.sh > logs/start-all.log 2>&1 &
-          for hp in 8371/health 8372/ok 8374/ok 8375/api/copilotkit/info 8376/ok 8370/api/copilotkit/info 5300/; do
+          for hp in 8372/ok 8374/ok 8375/api/copilotkit/info 8376/ok 8370/api/copilotkit/info 5300/; do
             port=${hp%%/*}; path=/${hp#*/}
             ok=
             tries=120; case "$port" in 8???) tries=48 ;; esac   # a dead backend costs 4 min, not 10
@@ -525,7 +525,7 @@ jobs:
           set -euo pipefail
           mkdir -p logs
           nohup bash start-all.sh > logs/start-all.log 2>&1 &
-          for hp in 8371/health 8372/ok 8374/ok 8375/api/copilotkit/info 8376/ok 8370/api/copilotkit/info 5300/; do
+          for hp in 8372/ok 8374/ok 8375/api/copilotkit/info 8376/ok 8370/api/copilotkit/info 5300/; do
             port=${hp%%/*}; path=/${hp#*/}
             ok=
             tries=120; case "$port" in 8???) tries=48 ;; esac   # a dead backend costs 4 min, not 10
@@ -696,7 +696,7 @@ jobs:
           set -euo pipefail
           mkdir -p logs
           nohup bash start-all.sh > logs/start-all.log 2>&1 &
-          for hp in 8371/health 8372/ok 8374/ok 8375/api/copilotkit/info 8376/ok 8370/api/copilotkit/info 5300/; do
+          for hp in 8372/ok 8374/ok 8375/api/copilotkit/info 8376/ok 8370/api/copilotkit/info 5300/; do
             port=${hp%%/*}; path=/${hp#*/}
             ok=
             tries=120; case "$port" in 8???) tries=48 ;; esac   # a dead backend costs 4 min, not 10

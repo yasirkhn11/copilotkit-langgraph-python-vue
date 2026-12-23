@@ -8,7 +8,6 @@
 # Keys: backend/.env (OPENAI_API_KEY), my-copilot-app/.env.intelligence (CPK_INTELLIGENCE_API_KEY, threads pages). Names in .env.example.
 cd "$(dirname "$0")"
 mkdir -p logs
-(cd backend && uv run main.py > ../logs/backend-8371.log 2>&1) &  # quickstart agent (LangGraph, FastAPI tab)
 WITH=; case "$(uname -s)" in MINGW*|MSYS*|CYGWIN*) WITH="--with colorama" ;; esac
 (cd backend/a && uv run --project .. $WITH langgraph dev --port 8372 --no-browser > ../../logs/backend-8372.log 2>&1) &  # chat pages
 (cd backend/b && uv run --project .. $WITH langgraph dev --port 8374 --no-browser > ../../logs/backend-8374.log 2>&1) &  # genui pages

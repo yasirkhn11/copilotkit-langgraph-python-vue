@@ -1,7 +1,7 @@
 // HARNESS: the Vue quickstart's server.ts registers a BuiltInAgent, not a LangGraph agent (team doc). This is that
 // server.ts (createCopilotNodeListener) with the harness's LangGraph agents in place of BuiltInAgent, one CopilotRuntime
 // per path prefix:
-//   /api/copilotkit            -> 8371 quickstart agent (backend/main.py)
+//   /api/copilotkit            -> guide agent (backend/c frontend_tools.py graph, 8376)
 //   /<page>/api/copilotkit     -> LangGraph page graphs (backend/a, b, c under langgraph dev; RUNTIMES below)
 // Port 8370 (doc: 8200, QA-RULES §4).
 import { createServer } from "node:http";
@@ -10,7 +10,9 @@ import { CopilotRuntime } from "@copilotkit/runtime/v2";
 import { createCopilotNodeListener } from "@copilotkit/runtime/v2/node";
 import { chatListeners } from "./server.chat"; // HARNESS (chat pages): their runtimes, see server.chat.ts
 
-const AGENT_URL = process.env.AGENT_URL ?? "http://localhost:8371/"; // HARNESS: doc 8000 -> 8371 (backend/main.py, LangGraph quickstart, AG-UI at /)
+// HARNESS: pages that show no agent of their own run on the HITL page's frontend_tools.py graph (CopilotKitMiddleware,
+// receives frontend tools), langgraph dev on 8376. The quickstart route keeps its own server.ts (8375).
+const AGENT_URL = process.env.AGENT_URL ?? "http://localhost:8376#frontend_tools_c";
 
 // HARNESS (genui): extra CopilotRuntime options per prefix (MCP Apps / A2UI blocks from the docs).
 function runtimeFor(url: string, extra: Record<string, unknown> = {}) {

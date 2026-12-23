@@ -5,8 +5,7 @@ QA harness for https://docs.copilotkit.ai/vue/langgraph-python. Every reachable 
 ## Layout
 
 ```
-backend/         LangGraph Python agents (uv): main.py 8371 (quickstart agent, FastAPI + ag-ui-langgraph),
-                 langgraph dev graphs a/ 8372, b/ 8374, c/ 8376
+backend/         LangGraph Python agents (uv): langgraph dev graphs a/ 8372, b/ 8374, c/ 8376
 my-copilot-app/  Vite app (5300), one root per doc page (src/App.vue routes by path, src/pages/<Page>App.vue);
                  runtime server.openai.ts (8370, one CopilotRuntime per path prefix); the quickstart's own server.ts (8375)
 autorecorder/    clip recorder (config/pages*.ts, actions/); films only ✅ pages

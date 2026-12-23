@@ -15,6 +15,16 @@ Stack: @copilotkit/vue 1.90.2, @copilotkit/runtime 1.90.2, @ag-ui/client 1.0.5, 
 - **Doc:** the page's delegation-log UI is React/Next.js code; there is no Vue version.
 - **Result:** the main feature (the live delegation log) can't be built from the page in a Vue app.
 
+### [State Rendering](https://docs.copilotkit.ai/vue/langgraph-python/generative-ui/state-rendering) (new break)
+**#10 The progress panel reads state the page's agent never writes.**
+- **Doc:** `ResearchProgress.vue` renders `state.status`, `state.draft`, `state.completed`, `state.total` of agent `researcher`; the page's Python is an `observed_steps` fragment and `shared_state_streaming.py`, which writes `document`.
+- **Result:** the agent runs and the panel stays on "Idle" with no draft. Failed in 2 probes; the team doc had it ✅.
+
+### [Render agent state in your app](https://docs.copilotkit.ai/vue/langgraph-python/shared-state/rendering-in-app) (new break)
+**#11 No agent on the page updates the canvas items.**
+- **Doc:** `Canvas.vue` renders `state.items` and the page's check step asks the agent to mark an item done; the page shows no agent and no tool that writes `items`.
+- **Result:** the agent answers "Marked the prototype item as done." and the item stays open. Failed in 2 probes; the team doc had it ✅.
+
 ## Minor notes
 
 - **#1** Quickstart (⚠️): the runtime file (`server.ts`) registers a `BuiltInAgent`, not a LangGraph agent; the harness connects the React LangGraph quickstart's `main.py` instead.
@@ -24,6 +34,7 @@ Stack: @copilotkit/vue 1.90.2, @copilotkit/runtime 1.90.2, @ag-ui/client 1.0.5, 
 - **#7** Agent Read-Only Context: the backend code is missing; the frontend tools code was used.
 - **#8** WebMCP: `searchOrders()` and `deleteOrder()` are never defined; the `tsx` blocks and `<RouterView />` assume React / vue-router.
 - **#9** useInterrupt: `lookupUserDepartment()` is never defined.
+- State Streaming: the document streams into the panel, but the agent posts no chat reply, so the recorder's take ends with "nothing rendered"; the page works by hand (harness only).
 - The team doc also lists Custom Graph, Prebuilt agent, Subgraphs, Configurable and Guardrails (❌: React/Next.js or missing frontend). None of them is in the current Vue sidebar, so they are out of scope (QA-RULES §9).
 
 ## Build-only

@@ -34,12 +34,11 @@ Never 3000 / 8000 (QA-RULES §4). A new repo takes a free block and is added to 
 |  | 8319 | device mirror (autorecorder/actions/android-mirror.ts, started by the recorder): the emulator screen as the demo window |
 | copilotkit-langgraph-python-vue (`langgraph-python/vue`) | 5300 | frontend (Vite) |
 |  | 8370 | runtime (my-copilot-app/server.openai.ts, one runtime per path prefix) |
-|  | 8371 | quickstart agent (backend/main.py, the React LangGraph quickstart's FastAPI main.py) |
 |  | 8372 | page agents: chat (backend/a, langgraph dev) |
 |  | 8374 | page agents: generative UI (backend/b, langgraph dev) |
 |  | 8375 | the Vue quickstart's own server.ts (quickstart route only) |
-|  | 8376 | page agents: shared state, state rendering, HITL, sub-agents (backend/c, langgraph dev) |
-| copilotkit-langgraph-python-angular (`langgraph-python/angular`) | 4410 | frontend (ng serve) |
+|  | 8376 | page agents: shared state, HITL, sub-agents and the guide agent for pages with no agent (backend/c, langgraph dev) |
+| copilotkit-langgraph-python-angular-qa (`langgraph-python/angular`) | 4410 | frontend (ng serve) |
 |  | 4411 | ng serve for frontend-headless/ (Headless UI page only) |
 |  | 8380 | Copilot Runtime (frontend/server.ts), /threads mount |
 |  | 8381 | quickstart agent (backend/main.py, the React LangGraph quickstart's FastAPI main.py) |

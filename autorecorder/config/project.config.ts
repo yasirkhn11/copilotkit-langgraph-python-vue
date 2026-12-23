@@ -91,11 +91,11 @@ export const PROJECT: ProjectConfig = {
   docBaseUrl: 'https://docs.copilotkit.ai/vue/langgraph-python',
 
   frontendUrl: process.env.FRONTEND_URL || 'http://localhost:5300',
-  backendUrl: process.env.BACKEND_URL || 'http://localhost:8371',
-  backendHealthPath: '/agent/health',
+  backendUrl: process.env.BACKEND_URL || 'http://localhost:8376',
+  backendHealthPath: '/ok',
 
   frontendStartCmd: './start-all.sh   (Vite on 5300, runtime server.openai.ts on 8370)',
-  backendStartCmd: './start-all.sh   (quickstart agent on 8371, page agents on 8372-8379)',
+  backendStartCmd: './start-all.sh   (langgraph dev graphs on 8372 / 8374 / 8376)',
 
   demoSuffix: '',
 

@@ -21,18 +21,17 @@ Every clip is watched by a person before it is uploaded. Never review, score or 
 - Ports (never 3000 / 8000):
   - **5300**: frontend (Vite)
   - **8370**: runtime (my-copilot-app/server.openai.ts, one runtime per path prefix)
-  - **8371**: quickstart agent (backend/main.py, the React LangGraph quickstart's FastAPI main.py)
   - **8372**: page agents: chat (backend/a, langgraph dev)
   - **8374**: page agents: generative UI (backend/b, langgraph dev)
   - **8375**: the Vue quickstart's own server.ts (quickstart route only)
-  - **8376**: page agents: shared state, state rendering, HITL, sub-agents (backend/c, langgraph dev)
+  - **8376**: page agents: shared state, HITL, sub-agents and the guide agent for pages with no agent (backend/c, langgraph dev)
 - Keys: `OPENAI_API_KEY`, `CPK_INTELLIGENCE_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
 - Copied from openai-agents-python/vue: the Vue guide pages share their frontend snippets; the agents are LangGraph (Python), served over AG-UI with ag-ui-langgraph.
 - Status of every page comes from the team doc (2-shared/team-doc/team-testing-doc.docx, "Guides (Vue) - LangGraph", LangGraph.python column).
 - The doc's ports 5173 / 8200 / 8000 are overridden. Page agents take 8372–8379; the runtime is one CopilotRuntime per path prefix (`/<page>/api/copilotkit`).
 - Env files: `backend/.env` (`OPENAI_API_KEY`), `my-copilot-app/.env.intelligence` (`CPK_INTELLIGENCE_API_KEY`).
 - `vite` dev never type-checks: `vue-tsc` / `vite build` errors are build-only findings.
-- Backends are LangGraph Python (copied from langgraph-python/react/backend): the quickstart agent is the React quickstart's FastAPI main.py; page graphs run under `langgraph dev`.
+- Backends are LangGraph Python (copied from langgraph-python/react/backend): page graphs run under `langgraph dev`; pages with no agent of their own use the HITL page's frontend_tools.py graph.
 - Start everything: `bash start-all.sh`. Recorder: `autorecorder/` (`npm run record -- --pages=<id>`, `doctor`); `autorecorder/core/` is generated, never edited here.
 - `assignment.json` is the single record per page: status, findings, and for a working page its clip.
 

@@ -1,7 +1,7 @@
 // HARNESS: runtimes for the "chat" page group, mounted by server.openai.ts on 8370 (one per path prefix).
 // The Vue pages use runtime-url="/api/copilotkit", which 404s on Vite (no proxy, no runtime on 5300), and agent
 // ids no page registers ("my-agent", "sales", "support"), so each prefix registers the ids its page uses:
-//   /chat/api/copilotkit           default + my-agent -> quickstart agent 8371 (Prebuilt Components, Slots,
+//   /chat/api/copilotkit           default + my-agent -> guide agent (8376 frontend_tools_c) (Prebuilt Components, Slots,
 //                                  Headless UI, Inspector)
 //   /programmatic-control/...      sales -> backend/a 8372 graph agentic_chat
 //   /agentic-chat-ui/...           default + agentic_chat -> 8372 graph agentic_chat
@@ -15,7 +15,7 @@ try {
   process.loadEnvFile(".env.intelligence"); // HARNESS: local key file (gitignored); CI passes the env var
 } catch {}
 
-const Q = process.env.AGENT_URL ?? "http://localhost:8371/"; // quickstart agent (backend/main.py)
+const Q = process.env.AGENT_URL ?? "http://localhost:8376#frontend_tools_c"; // guide agent (backend/c, frontend_tools.py)
 const P = process.env.CHAT_PAGES_URL ?? "http://localhost:8372"; // backend/a (langgraph dev)
 const http = (target: string) => agentFor(target);
 

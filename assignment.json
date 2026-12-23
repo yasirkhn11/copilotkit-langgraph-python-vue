@@ -204,9 +204,13 @@
    "child": true,
    "docPath": "generative-ui/state-rendering",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
+   "status": "❌",
+   "findings": [
+    10
+   ],
+   "notes": [
+    "Issue: new break (team doc ✅): the progress panel reads status/draft, but the page's agent writes `document`; nothing renders (2 probes)."
+   ],
    "links": []
   },
   {
@@ -253,9 +257,13 @@
    "child": true,
    "docPath": "shared-state/rendering-in-app",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
+   "status": "❌",
+   "findings": [
+    11
+   ],
+   "notes": [
+    "Issue: new break (team doc ✅): no agent on the page writes `items`; the agent says it marked the item done but the list never changes (2 probes)."
+   ],
    "links": []
   },
   {

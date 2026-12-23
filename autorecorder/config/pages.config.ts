@@ -2,8 +2,8 @@
  * One entry per tested doc page of https://docs.copilotkit.ai/vue/langgraph-python, in the order the
  * clips are numbered. docUrl, demoUrl and the filename are derived from project.config.ts.
  * One Vite app (5300), one root per route (my-copilot-app/src/App.vue). Quickstart: its own server.ts verbatim
- * (BuiltInAgent, 8375). Other pages: my-copilot-app/server.openai.ts (8370), HttpAgents to this repo's Python
- * agents (8371 agent, 8372-8379 page agents). The Vue quickstart never connects an OpenAI Agents SDK agent
+ * (BuiltInAgent, 8375). Other pages: my-copilot-app/server.openai.ts (8370), LangGraphAgents to this repo's
+ * langgraph dev graphs (8372 / 8374 / 8376). The Vue quickstart never connects a LangGraph agent
  * (FINDINGS.md #1), so that wiring is harness code.
  * Pages are grouped in pages-chat.ts, pages-genui.ts and pages-interact.ts (id = assignment.json pages[].id,
  * route = App.vue route).
