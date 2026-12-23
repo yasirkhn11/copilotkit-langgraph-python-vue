@@ -1,0 +1,14 @@
+{
+  "python_version": "3.12",
+  "dockerfile_lines": [],
+  "dependencies": ["."],
+  "package_manager": "uv",
+  "graphs": {
+    "sample_agent": "./main.py:graph",
+    "agentic_chat": "./agentic_chat.py:graph",
+    "reasoning_agent": "./reasoning_agent.py:graph",
+    "frontend_tools": "./frontend_tools.py:graph",
+    "agent_config_agent": "./agent_config_agent.py:graph"
+  },
+  "env": ".env"
+}

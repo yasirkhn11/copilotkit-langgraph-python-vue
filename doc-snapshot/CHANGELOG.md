@@ -1,0 +1,30 @@
+# Doc snapshot changelog
+
+## 2026-12-23
+
+- prebuilt-components/copilot-threads-drawer: NEW new (+244 / -0)
+- (root): NEW new (+198 / -0)
+- prebuilt-components: NEW new (+67 / -0)
+- custom-look-and-feel/headless-ui: NEW new (+184 / -0)
+- programmatic-control: NEW new (+189 / -0)
+- custom-look-and-feel/slots: NEW new (+278 / -0)
+- headless-threads: NEW new (+184 / -0)
+- generative-ui/tool-based: NEW new (+86 / -0)
+- generative-ui/tool-rendering: NEW new (+160 / -0)
+- frontend-tools: NEW new (+84 / -0)
+- generative-ui/state-rendering: NEW new (+340 / -0)
+- generative-ui/mcp-apps: NEW new (+149 / -0)
+- shared-state: NEW new (+298 / -0)
+- shared-state/rendering-in-app: NEW new (+123 / -0)
+- shared-state/streaming: NEW new (+353 / -0)
+- human-in-the-loop: NEW new (+192 / -0)
+- human-in-the-loop/useInterrupt: NEW new (+308 / -0)
+- shared-state/agent-readonly: NEW new (+72 / -0)
+- human-in-the-loop/headless: NEW new (+178 / -0)
+- webmcp: NEW new (+230 / -0)
+- multi-agent/subagents: NEW new (+577 / -0)
+- human-in-the-loop/governed-actions: NEW new (+243 / -0)
+- vs-code-extension: NEW new (+125 / -0)
+- agent-config: NEW new (+99 / -0)
+- inspector: NEW new (+365 / -0)
+- sidebar: added /vue/langgraph-python, /vue/langgraph-python/build-with-agents, /vue/langgraph-python/intelligence/overview, /vue/langgraph-python/frontend-tools, /vue/langgraph-python/webmcp, /vue/langgraph-python/multi-agent/subagents, /vue/langgraph-python/telemetry, /vue/langgraph-python/community-frameworks, /vue/langgraph-python/prebuilt-components, /vue/langgraph-python/custom-look-and-feel/slots, /vue/langgraph-python/custom-look-and-feel/headless-ui, /vue/langgraph-python/prebuilt-components/copilot-threads-drawer, /vue/langgraph-python/headless-threads, /vue/langgraph-python/generative-ui/tool-based, /vue/langgraph-python/generative-ui/tool-rendering, /vue/langgraph-python/generative-ui/state-rendering, /vue/langgraph-python/generative-ui/mcp-apps, /vue/langgraph-python/shared-state, /vue/langgraph-python/shared-state/rendering-in-app, /vue/langgraph-python/shared-state/streaming, /vue/langgraph-python/shared-state/agent-readonly, /vue/langgraph-python/human-in-the-loop, /vue/langgraph-python/human-in-the-loop/useInterrupt, /vue/langgraph-python/human-in-the-loop/headless, /vue/langgraph-python/human-in-the-loop/governed-actions, /vue/langgraph-python/inspector, /vue/langgraph-python/vs-code-extension; removed /vue/openai-agents-python, /vue/openai-agents-python/build-with-agents, /vue/openai-agents-python/intelligence/overview, /vue/openai-agents-python/frontend-tools, /vue/openai-agents-python/webmcp, /vue/openai-agents-python/multi-agent/subagents, /vue/openai-agents-python/telemetry, /vue/openai-agents-python/community-frameworks, /vue/openai-agents-python/prebuilt-components, /vue/openai-agents-python/custom-look-and-feel/slots, /vue/openai-agents-python/custom-look-and-feel/headless-ui, /vue/openai-agents-python/prebuilt-components/copilot-threads-drawer, /vue/openai-agents-python/headless-threads, /vue/openai-agents-python/generative-ui/tool-based, /vue/openai-agents-python/generative-ui/tool-rendering, /vue/openai-agents-python/generative-ui/state-rendering, /vue/openai-agents-python/generative-ui/mcp-apps, /vue/openai-agents-python/shared-state, /vue/openai-agents-python/shared-state/rendering-in-app, /vue/openai-agents-python/shared-state/streaming, /vue/openai-agents-python/shared-state/agent-readonly, /vue/openai-agents-python/human-in-the-loop, /vue/openai-agents-python/human-in-the-loop/useInterrupt, /vue/openai-agents-python/human-in-the-loop/headless, /vue/openai-agents-python/human-in-the-loop/governed-actions, /vue/openai-agents-python/inspector, /vue/openai-agents-python/vs-code-extension
